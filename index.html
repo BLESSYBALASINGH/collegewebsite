@@ -1,0 +1,305 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bright Future College</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f5f6ff;
+    color: #222;
+}
+
+header {
+    background: linear-gradient(90deg, #4b00a8, #a000d6);
+    color: white;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+header h2 {
+    font-size: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #ffda79;
+}
+
+.hero {
+    min-height: 480px;
+    background: linear-gradient(120deg, #330066cc, #8e24aacc),
+    url('https://images.unsplash.com/photo-1562774053-701939374585?w=1400');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 25px;
+}
+
+.btn {
+    background: #ffcf33;
+    color: #32105c;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+section {
+    padding: 60px 8%;
+    text-align: center;
+}
+
+section h2 {
+    color: #6200a8;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+.about p {
+    max-width: 800px;
+    margin: auto;
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 18px #00000015;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    background: #f0e5ff;
+}
+
+.card h3 {
+    color: #8500bd;
+    margin: 15px 0;
+}
+
+.icon {
+    font-size: 45px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.contact {
+    background: #eee5ff;
+}
+
+.contact input,
+.contact textarea {
+    width: 100%;
+    max-width: 500px;
+    padding: 13px;
+    margin: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.contact button {
+    background: #7200bb;
+    color: white;
+    padding: 13px 30px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+footer {
+    background: #260044;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+@media(max-width: 600px) {
+    header {
+        justify-content: center;
+        gap: 15px;
+    }
+
+    nav {
+        text-align: center;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 6px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h2>🎓 Bright Future College</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#courses">Courses</a>
+        <a href="#facilities">Facilities</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <h1>Welcome to Bright Future College</h1>
+    <p>Learn Today, Lead Tomorrow!</p>
+    <a href="#courses" class="btn">Explore Courses</a>
+</div>
+
+<section class="about" id="about">
+    <h2>About Our College</h2>
+    <p>
+        Bright Future College is a place where knowledge,
+        creativity and innovation come together.
+        We provide quality education and encourage students
+        to achieve their dreams and build a successful future.
+    </p>
+</section>
+
+<section id="courses">
+    <h2>Our Departments</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="icon">💻</div>
+            <h3>Information Technology</h3>
+            <p>Explore programming and modern technologies.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🖥️</div>
+            <h3>Computer Science</h3>
+            <p>Learn software development and computing.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">📡</div>
+            <h3>Electronics</h3>
+            <p>Discover electronics and communication.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">⚙️</div>
+            <h3>Mechanical</h3>
+            <p>Learn engineering and machine technology.</p>
+        </div>
+    </div>
+</section>
+
+<section id="facilities">
+    <h2>Our Facilities</h2>
+    <div class="cards">
+        <div class="card">
+            <div class="icon">📚</div>
+            <h3>Library</h3>
+            <p>Books and digital learning resources.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🔬</div>
+            <h3>Laboratories</h3>
+            <p>Practical learning with modern equipment.</p>
+        </div>
+
+        <div class="card">
+            <div class="icon">🏏</div>
+            <h3>Sports</h3>
+            <p>Sports and extracurricular activities.</p>
+        </div>
+    </div>
+</section>
+
+<section class="gallery">
+    <h2>Our Campus Gallery</h2>
+    <div class="cards">
+        <img src="https://images.unsplash.com/photo-1562774053-701939374585?w=500" alt="College campus">
+        <img src="https://images.unsplash.com/photo-1498243691581-b145c3f54a5a?w=500" alt="College library">
+        <img src="https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=500" alt="Students learning">
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required><br>
+        <input type="email" placeholder="Your Email" required><br>
+        <textarea placeholder="Your Message" rows="4" required></textarea><br>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Bright Future College | All Rights Reserved</p>
+    <p>Designed with ❤️ for Students</p>
+</footer>
+
+<script>
+function sendMessage(event) {
+    event.preventDefault();
+    alert("Thank you! Your message has been received.");
+    event.target.reset();
+}
+</script>
+
+</body>
+</html>
